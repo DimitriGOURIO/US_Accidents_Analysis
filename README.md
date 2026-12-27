@@ -63,13 +63,17 @@ Prophet wins two windows out of four, so it is not reliably better than the base
 | `figures/` | Main charts and dashboard screenshots |
 | `docs/` | Static export of the dashboard |
 
+## Read the notebook online
+
+GitHub does not display the interactive charts. To see them without installing anything, open the notebook in [nbviewer](https://nbviewer.org/github/DimitriGOURIO/US_Accidents_Analysis/blob/main/notebooks/US_Accidents_Analysis.ipynb).
+
 ## Run the project
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Then run `notebooks/US_Accidents_Analysis.ipynb` from top to bottom (about one minute). The last cell opens the dashboard at http://127.0.0.1:8050.
+Then run `notebooks/US_Accidents_Analysis.ipynb` from top to bottom (about one minute, Python 3.10 or later). The dashboard opens below the last code cell, and at the address printed there (usually http://127.0.0.1:8050) while the notebook is running.
 
 ## Data
 
